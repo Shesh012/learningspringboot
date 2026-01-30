@@ -1,6 +1,25 @@
 spring:
   application:
     name: learningspringboot
+  datasource:
+    url: jdbc:h2:mem:testdb
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 1
+      idle-timeout: 30000
+      max-lifetime: 600000
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+          
+
+#pring.datasource.url=jdbc:postgresql://db.xxxxx.supabase.co:5432/postgres?sslmode=require
+##spring.datasource.password=YOUR_PASSWORD
+#spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
 server:
-  port: 8081
-  
+  port: 9090
