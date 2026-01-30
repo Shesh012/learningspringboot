@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: learningspringboot
+server:
+  port: 8081
+  
